@@ -7,7 +7,7 @@ This repository provides the dataset description and samples for the paper:
 
 ## Dataset overview
 
-**Viable Bio-Speckle Dataset** contains **32,600 strictly paired target–speckle images** acquired by projecting target patterns onto a digital micromirror device (DMD) and recording the scattered intensity **through metabolically viable ex-vivo rat skin** (used within 4 h of excision, saline-treated only).
+**Viable Bio-Speckle Dataset** contains **32,600 strictly paired target–speckle images** acquired by projecting target patterns onto a digital micromirror device (DMD) and recording the scattered intensity **through metabolically viable ex-vivo mouse skin** (used within 4 h of excision, saline-treated only).
 
 | Subset | Targets | Pairs | Split |
 |---|---|---|---|
